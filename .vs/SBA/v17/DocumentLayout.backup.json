@@ -1,0 +1,233 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hasib\\Videos\\SBA\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EB3F4C5F-924D-4816-8D21-673AA577FCEA}|SBA\\SBA.csproj|c:\\users\\hasib\\videos\\sba\\sba\\alluser\\userorder.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB3F4C5F-924D-4816-8D21-673AA577FCEA}|SBA\\SBA.csproj|solutionrelative:sba\\alluser\\userorder.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB3F4C5F-924D-4816-8D21-673AA577FCEA}|SBA\\SBA.csproj|C:\\Users\\hasib\\Videos\\SBA\\sba\\alluser\\useradd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EB3F4C5F-924D-4816-8D21-673AA577FCEA}|SBA\\SBA.csproj|solutionrelative:sba\\alluser\\useradd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB3F4C5F-924D-4816-8D21-673AA577FCEA}|SBA\\SBA.csproj|C:\\Users\\hasib\\Videos\\SBA\\sba\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB3F4C5F-924D-4816-8D21-673AA577FCEA}|SBA\\SBA.csproj|solutionrelative:sba\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB3F4C5F-924D-4816-8D21-673AA577FCEA}|SBA\\SBA.csproj|C:\\Users\\hasib\\Videos\\SBA\\sba\\dataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB3F4C5F-924D-4816-8D21-673AA577FCEA}|SBA\\SBA.csproj|solutionrelative:sba\\dataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB3F4C5F-924D-4816-8D21-673AA577FCEA}|SBA\\SBA.csproj|C:\\Users\\hasib\\Videos\\SBA\\sba\\alluser\\userremove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EB3F4C5F-924D-4816-8D21-673AA577FCEA}|SBA\\SBA.csproj|solutionrelative:sba\\alluser\\userremove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB3F4C5F-924D-4816-8D21-673AA577FCEA}|SBA\\SBA.csproj|C:\\Users\\hasib\\Videos\\SBA\\sba\\alluser\\userorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EB3F4C5F-924D-4816-8D21-673AA577FCEA}|SBA\\SBA.csproj|solutionrelative:sba\\alluser\\userorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB3F4C5F-924D-4816-8D21-673AA577FCEA}|SBA\\SBA.csproj|C:\\Users\\hasib\\Videos\\SBA\\sba\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EB3F4C5F-924D-4816-8D21-673AA577FCEA}|SBA\\SBA.csproj|solutionrelative:sba\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB3F4C5F-924D-4816-8D21-673AA577FCEA}|SBA\\SBA.csproj|C:\\Users\\hasib\\Videos\\SBA\\sba\\alluser\\userupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB3F4C5F-924D-4816-8D21-673AA577FCEA}|SBA\\SBA.csproj|solutionrelative:sba\\alluser\\userupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB3F4C5F-924D-4816-8D21-673AA577FCEA}|SBA\\SBA.csproj|C:\\Users\\hasib\\Videos\\SBA\\sba\\alluser\\userorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB3F4C5F-924D-4816-8D21-673AA577FCEA}|SBA\\SBA.csproj|solutionrelative:sba\\alluser\\userorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB3F4C5F-924D-4816-8D21-673AA577FCEA}|SBA\\SBA.csproj|C:\\Users\\hasib\\Videos\\SBA\\sba\\alluser\\userupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EB3F4C5F-924D-4816-8D21-673AA577FCEA}|SBA\\SBA.csproj|solutionrelative:sba\\alluser\\userupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB3F4C5F-924D-4816-8D21-673AA577FCEA}|SBA\\SBA.csproj|C:\\Users\\hasib\\Videos\\SBA\\sba\\alluser\\useradd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB3F4C5F-924D-4816-8D21-673AA577FCEA}|SBA\\SBA.csproj|solutionrelative:sba\\alluser\\useradd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB3F4C5F-924D-4816-8D21-673AA577FCEA}|SBA\\SBA.csproj|C:\\Users\\hasib\\Videos\\SBA\\sba\\alluser\\usercreateac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EB3F4C5F-924D-4816-8D21-673AA577FCEA}|SBA\\SBA.csproj|solutionrelative:sba\\alluser\\usercreateac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB3F4C5F-924D-4816-8D21-673AA577FCEA}|SBA\\SBA.csproj|C:\\Users\\hasib\\Videos\\SBA\\sba\\alluser\\usercreateac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB3F4C5F-924D-4816-8D21-673AA577FCEA}|SBA\\SBA.csproj|solutionrelative:sba\\alluser\\usercreateac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 52,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DataAccess.cs",
+              "DocumentMoniker": "C:\\Users\\hasib\\Videos\\SBA\\SBA\\DataAccess.cs",
+              "RelativeDocumentMoniker": "SBA\\DataAccess.cs",
+              "ToolTip": "C:\\Users\\hasib\\Videos\\SBA\\SBA\\DataAccess.cs",
+              "RelativeToolTip": "SBA\\DataAccess.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T10:24:54.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Userremove.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hasib\\Videos\\SBA\\SBA\\alluser\\Userremove.cs",
+              "RelativeDocumentMoniker": "SBA\\alluser\\Userremove.cs",
+              "ToolTip": "C:\\Users\\hasib\\Music\\SBA\\SBA\\alluser\\Userremove.cs [Design]",
+              "RelativeToolTip": "..\\..\\Music\\SBA\\SBA\\alluser\\Userremove.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T10:47:09.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Userorder.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hasib\\Videos\\SBA\\SBA\\alluser\\Userorder.cs",
+              "RelativeDocumentMoniker": "SBA\\alluser\\Userorder.cs",
+              "ToolTip": "C:\\Users\\hasib\\Music\\SBA\\SBA\\alluser\\Userorder.cs [Design]*",
+              "RelativeToolTip": "..\\..\\Music\\SBA\\SBA\\alluser\\Userorder.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T10:47:07.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dashboard.cs",
+              "DocumentMoniker": "C:\\Users\\hasib\\Videos\\SBA\\SBA\\Dashboard.cs",
+              "RelativeDocumentMoniker": "SBA\\Dashboard.cs",
+              "ToolTip": "C:\\Users\\hasib\\Videos\\SBA\\SBA\\Dashboard.cs",
+              "RelativeToolTip": "SBA\\Dashboard.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAmwHQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T10:42:36.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Useradd.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hasib\\Videos\\SBA\\SBA\\alluser\\Useradd.cs",
+              "RelativeDocumentMoniker": "SBA\\alluser\\Useradd.cs",
+              "ToolTip": "C:\\Users\\hasib\\Music\\SBA\\SBA\\alluser\\Useradd.cs [Design]",
+              "RelativeToolTip": "..\\..\\Music\\SBA\\SBA\\alluser\\Useradd.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T10:40:57.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Userorder.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\hasib\\Videos\\SBA\\SBA\\alluser\\Userorder.Designer.cs",
+              "RelativeDocumentMoniker": "SBA\\alluser\\Userorder.Designer.cs",
+              "ToolTip": "C:\\Users\\hasib\\Videos\\SBA\\SBA\\alluser\\Userorder.Designer.cs",
+              "RelativeToolTip": "SBA\\alluser\\Userorder.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T08:10:39.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Userorder.cs",
+              "DocumentMoniker": "C:\\Users\\hasib\\Videos\\SBA\\SBA\\alluser\\Userorder.cs",
+              "RelativeDocumentMoniker": "SBA\\alluser\\Userorder.cs",
+              "ToolTip": "C:\\Users\\hasib\\Music\\SBA\\SBA\\alluser\\Userorder.cs*",
+              "RelativeToolTip": "..\\..\\Music\\SBA\\SBA\\alluser\\Userorder.cs*",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAYwIQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:19:06.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Userupdate.cs",
+              "DocumentMoniker": "C:\\Users\\hasib\\Videos\\SBA\\SBA\\alluser\\Userupdate.cs",
+              "RelativeDocumentMoniker": "SBA\\alluser\\Userupdate.cs",
+              "ToolTip": "C:\\Users\\hasib\\Videos\\SBA\\SBA\\alluser\\Userupdate.cs",
+              "RelativeToolTip": "SBA\\alluser\\Userupdate.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAkwHcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:18:47.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Dashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hasib\\Videos\\SBA\\SBA\\Dashboard.cs",
+              "RelativeDocumentMoniker": "SBA\\Dashboard.cs",
+              "ToolTip": "C:\\Users\\hasib\\Music\\SBA\\SBA\\Dashboard.cs [Design]",
+              "RelativeToolTip": "..\\..\\Music\\SBA\\SBA\\Dashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T21:55:36.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Useradd.cs",
+              "DocumentMoniker": "C:\\Users\\hasib\\Videos\\SBA\\SBA\\alluser\\Useradd.cs",
+              "RelativeDocumentMoniker": "SBA\\alluser\\Useradd.cs",
+              "ToolTip": "C:\\Users\\hasib\\Videos\\SBA\\SBA\\alluser\\Useradd.cs",
+              "RelativeToolTip": "SBA\\alluser\\Useradd.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAowGIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T22:19:07.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Userupdate.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hasib\\Videos\\SBA\\SBA\\alluser\\Userupdate.cs",
+              "RelativeDocumentMoniker": "SBA\\alluser\\Userupdate.cs",
+              "ToolTip": "C:\\Users\\hasib\\Music\\SBA\\SBA\\alluser\\Userupdate.cs [Design]",
+              "RelativeToolTip": "..\\..\\Music\\SBA\\SBA\\alluser\\Userupdate.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T07:18:44.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserCreateac.cs",
+              "DocumentMoniker": "C:\\Users\\hasib\\Videos\\SBA\\SBA\\alluser\\UserCreateac.cs",
+              "RelativeDocumentMoniker": "SBA\\alluser\\UserCreateac.cs",
+              "ToolTip": "C:\\Users\\hasib\\Videos\\SBA\\SBA\\alluser\\UserCreateac.cs",
+              "RelativeToolTip": "SBA\\alluser\\UserCreateac.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T22:09:10.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserCreateac.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hasib\\Videos\\SBA\\SBA\\alluser\\UserCreateac.cs",
+              "RelativeDocumentMoniker": "SBA\\alluser\\UserCreateac.cs",
+              "ToolTip": "C:\\Users\\hasib\\Music\\SBA\\SBA\\alluser\\UserCreateac.cs [Design]",
+              "RelativeToolTip": "..\\..\\Music\\SBA\\SBA\\alluser\\UserCreateac.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T22:05:51.337Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 8,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
